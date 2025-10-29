@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+    let num = +prompt("Digite um numero")
+    function fatorialFor(num) {
+   if (num < 0) return "Fatorial não definido para números negativos";
+   let resultado = 1;
+   for (let i = num; i > 1; i--) {
+       resultado *= i;
+   }
+   return resultado;
+}
+document.write(fatorialFor(num)); 
+</script>
+</body>
+</html>
